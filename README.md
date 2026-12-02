@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,45:1E3A8A,80:38BDF8,100:818CF8&height=210&section=header&text=A16Nights&fontSize=64&fontColor=F8FAFC&fontAlignY=38&desc=%E8%BE%BB%E5%9B%9E%E5%8D%81%E5%85%AD%E5%A4%9C%20%C2%B7%20Azure%20Suite%20Architect%20%26%20Toolmaker&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="A16Nights Header Banner" />
+<img src="./assets/header.svg" width="100%" alt="A16Nights Header Banner" />
 
 <!-- Typing SVG -->
 <a href="https://github.com/A16Nights">
@@ -244,6 +244,6 @@ Windows 桌面与网页低打扰 UIA / OCR / CDP 操控台，支持 15 状态独
 
 **✨ Thanks for visiting! If any Azure Suite plugin made your workflow smoother, feel free to leave a ⭐**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:818CF8,35:38BDF8,75:1E3A8A,100:0B1120&height=110&section=footer" width="100%" alt="Footer Wave" />
+<img src="./assets/footer.svg" width="100%" alt="Footer Wave" />
 
 </div>
