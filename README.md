@@ -197,13 +197,16 @@ Windows 桌面与网页低打扰 UIA / OCR / CDP 操控台，支持 15 状态独
 ### 📊 GitHub Analytics · 数据概览
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=A16Nights&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0" alt="A16Nights GitHub Stats" height="168" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=A16Nights&theme=tokyonight&hide_border=true&background=0B1120&stroke=1E293B&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" alt="A16Nights GitHub Streak" height="168" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=A16Nights&theme=tokyonight" alt="A16Nights Profile Details" width="96%" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=A16Nights&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=38BDF8&text_color=E2E8F0&langs_count=8" alt="Top Languages" height="168" />
-  <img src="https://github-profile-trophy.vercel.app/?username=A16Nights&theme=tokyonight&no-bg=true&no-frame=true&column=4&row=1&margin-w=10" alt="GitHub Trophies" height="168" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=A16Nights&theme=tokyonight" alt="A16Nights Stats" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=A16Nights&theme=tokyonight" alt="Most Commit Languages" height="170" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=A16Nights&theme=tokyonight&hide_border=true&background=0B1120&stroke=1E293B&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" alt="A16Nights GitHub Streak" height="170" />
 </div>
 
 ---
